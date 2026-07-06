@@ -1,3 +1,10 @@
+/**
+ * Clase principal (App) para la ejecución y prueba del Módulo de Producto 
+ * del proyecto Estilo Único.
+ * 
+ * @author Yesid Cortes
+ * @version 1.0
+ */
 import java.util.List;
 
 public class App {

@@ -1,3 +1,8 @@
+/**
+ * Inserta un nuevo producto en la base de datos MySQL.
+ * @param producto Objeto con los datos del producto a registrar.
+ * @return boolean True si el registro fue exitoso, False en caso contrario.
+ */
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;

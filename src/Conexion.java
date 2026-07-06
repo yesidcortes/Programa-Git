@@ -1,3 +1,10 @@
+/**
+ * Clase que representa el modelo de Producto para el proyecto Estilo Único.
+ * Cumple con las especificaciones del diagrama de clases preestablecido.
+ * 
+ * @author Yesid Cortes
+ * @version 1.0
+ */
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
